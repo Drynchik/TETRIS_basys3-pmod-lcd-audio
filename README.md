@@ -1,3 +1,9 @@
-Проект Тетрис с внешними PMOD 
-![Аудио модуль](https://github.com/drynchil/TETRIS_basys-pmod-lcd-audio/audio.jpg
-![Дисплей](https://github.com/drynchil/TETRIS_basys-pmod-lcd-audio/disp.jpg
+Проект Тетрис с внешними PMOD
+
+PMOD-LCD-0.96 дисплей ST7735R для FPGA
+
+<img src="dop.jpg" alt="Дисплей" width="400">
+
+CEA PMOD AUDIO Модуль расширения Icesugar FPGA
+
+<img src="audio.jpg" alt="Аудио модуль" width="400">
