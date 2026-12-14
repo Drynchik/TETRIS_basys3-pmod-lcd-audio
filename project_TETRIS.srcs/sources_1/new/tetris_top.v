@@ -35,7 +35,9 @@ module tetris_top (
     output wire lcd_dc,
     output wire lcd_sck,
     output wire lcd_rst,
-    output wire audio_out
+    output wire audio_out,
+    output wire [3:0] seg_an,       // аноды
+    output wire [6:0] seg_data      // сегменты
 );
 
     // ------------------------------------------------------------------
@@ -134,6 +136,15 @@ module tetris_top (
         .ev_gameover(ev_gameover),
         .game_over (game_over),
         .audio_out (audio_out)
+    );
+    
+    
+    seg7_display u_seg (
+        .clk  (clk100),
+        .rst  (btnC),
+        .value(lines_cnt),
+        .an   (seg_an),
+        .seg  (seg_data)
     );
 
 endmodule
